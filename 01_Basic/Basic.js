@@ -3,3 +3,6 @@ function printHello() {
 }
 
 printHello();
+
+var name = "har";
+console.log(name);
