@@ -14,5 +14,5 @@ console.log(typeof c);
 
 console.log(typeof d);
 
-let arr = {};
+let arr = [1,2,3,4];
 console.log(arr instanceof Array);
