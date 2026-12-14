@@ -10,9 +10,7 @@ if (score1 >= 45) {
 }
 
 //Terniary 
-
 let result1 = score1 >= 45 ? "Pass" : "Fail";
-
 
 let score2 = 40;
 
@@ -23,6 +21,7 @@ if (score2 >= 45) {
 }
 
 let result2 = score2 >= 45 ? "Pass" : "Fail";
+
 
 //With function - write once, reuse 
 function getResult(score) {
