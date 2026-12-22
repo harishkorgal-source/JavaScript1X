@@ -1,0 +1,10 @@
+class ClassName {
+
+    constructor() {
+
+    }
+
+    methodName() {
+
+    }
+}
